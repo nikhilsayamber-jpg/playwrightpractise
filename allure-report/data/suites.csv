@@ -1,0 +1,8 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","454","test 2","chromium","2026-01-05","passed","2026-01-05","","chapter04\Rerun.spec.ts","",""
+"","4644","prompt alet","chromium","2026-01-05","passed","2026-01-05","","chapter04\alerts.spec.ts","",""
+"","4574","popup alerts","chromium","2026-01-05","passed","2026-01-05","","chapter04\alerts.spec.ts","",""
+"","502","test 3","chromium","2026-01-05","failed","2026-01-05","","chapter04\Rerun.spec.ts","",""
+"","4636","popup dismiss","chromium","2026-01-05","passed","2026-01-05","","chapter04\alerts.spec.ts","",""
+"","3072","Handle drag and drop in Playwright","chromium","2026-01-05","passed","2026-01-05","","chapter02\draganddrop.spec.ts","",""
+"","2213","resurn the failed tests","chromium","2026-01-05","passed","2026-01-05","","chapter04\Rerun.spec.ts","",""

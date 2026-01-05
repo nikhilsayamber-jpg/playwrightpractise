@@ -1,0 +1,13 @@
+{
+    "TestDataSet1": {
+        "skill1": "Playwright by testers talk",
+        "skill2": "Cypress by testers talk"
+    
+   },
+    "TestDataSet2": {
+        "skill1": "Selenium by testers talk",
+        "skill2": "Appium by testers talk"
+
+    }
+
+}

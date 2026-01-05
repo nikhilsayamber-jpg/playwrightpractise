@@ -1,0 +1,2 @@
+dialog message is :Sample alert
+dialog type is :alert

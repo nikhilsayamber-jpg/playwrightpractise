@@ -1,0 +1,6 @@
+Repository name is :PlaywrightTutorialFullCourse
+Repository name is :PostmanCollectionsByTestersTalk
+Repository name is :PlaywrightAPITestingTutorial
+Repository name is :RestAssuredAPITestingFramework
+Repository name is :PlaywrightTypeScriptTutorialFullCourse
+Repository name is :CypressTutorialFullCourse

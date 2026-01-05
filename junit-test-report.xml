@@ -1,0 +1,44 @@
+<testsuites id="" name="" tests="2" failures="2" skipped="0" errors="0" time="22.852716000000015">
+<testsuite name="chapter05\DDTusingjson.spec.ts" timestamp="2026-01-05T14:21:32.172Z" hostname="chromium" tests="2" failures="2" skipped="0" time="19.402" errors="0">
+<testcase name="DDT using JSON file - TestDataSet1" classname="chapter05\DDTusingjson.spec.ts" time="14.672">
+<failure message="DDTusingjson.spec.ts:23:9 DDT using JSON file - TestDataSet1" type="FAILURE">
+<![CDATA[  [chromium] › chapter05\DDTusingjson.spec.ts:23:9 › DDT using JSON file - TestDataSet1 ────────────
+
+    Error: locator.fill: Target page, context or browser has been closed
+    Call log:
+      - waiting for getByLabel('search', { exact: true })
+
+
+      24 |         await page.goto("https://google.com");
+      25 |
+    > 26 |         await page.getByLabel('search',{exact: true}).fill(skill.skill1);
+         |                                                       ^
+      27 |         await page.getByLabel('search',{exact: true}).press('Enter');
+      28 |         
+      29 |     })
+        at C:\playwright\practice\tests\chapter05\DDTusingjson.spec.ts:26:55
+]]>
+</failure>
+</testcase>
+<testcase name="DDT using JSON file - TestDataSet2" classname="chapter05\DDTusingjson.spec.ts" time="4.73">
+<failure message="DDTusingjson.spec.ts:23:9 DDT using JSON file - TestDataSet2" type="FAILURE">
+<![CDATA[  [chromium] › chapter05\DDTusingjson.spec.ts:23:9 › DDT using JSON file - TestDataSet2 ────────────
+
+    Error: locator.fill: Target page, context or browser has been closed
+    Call log:
+      - waiting for getByLabel('search', { exact: true })
+
+
+      24 |         await page.goto("https://google.com");
+      25 |
+    > 26 |         await page.getByLabel('search',{exact: true}).fill(skill.skill1);
+         |                                                       ^
+      27 |         await page.getByLabel('search',{exact: true}).press('Enter');
+      28 |         
+      29 |     })
+        at C:\playwright\practice\tests\chapter05\DDTusingjson.spec.ts:26:55
+]]>
+</failure>
+</testcase>
+</testsuite>
+</testsuites>

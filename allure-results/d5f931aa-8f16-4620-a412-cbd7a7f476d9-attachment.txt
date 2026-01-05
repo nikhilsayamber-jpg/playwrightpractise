@@ -1,0 +1,2 @@
+dialog message is Are you sure?
+dialog type is :confirm
